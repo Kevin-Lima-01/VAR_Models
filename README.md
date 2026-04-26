@@ -1,6 +1,7 @@
 # VAR Models for Monetary Policy Analysis
 
-This repository contains a collection of **Vector Autoregression (VAR)** codes in **R** focused on estimating the effects of **monetary policy**. The research addresses key macroeconomic questions related to money neutrality, real and nominal impacts, long-run implications, and the role of **forward guidance**.
+This repository contains a collection of **Vector Autoregression (VAR)** codes in **R**, developed as part of an **Applied Macroeconometrics** course. The projects focus on estimating the effects of **monetary policy**, addressing key macroeconomic questions related to money neutrality, real and nominal impacts, long-run implications, and the role of **forward guidance**.
+
 
 ## Research Questions
 
